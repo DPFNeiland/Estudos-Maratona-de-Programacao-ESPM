@@ -4,7 +4,9 @@ using namespace std;
 
 using ll = long long;
 
+// const vector<int>& v seria melhor para evitar quaisquer mudanças dentro da função
 ll solve( vector<int>& v){
+    // a soma no máximo é de 200.000, long, int seria mais interessante
     ll disc = 1;
     int n = v.size() - 1;
 
