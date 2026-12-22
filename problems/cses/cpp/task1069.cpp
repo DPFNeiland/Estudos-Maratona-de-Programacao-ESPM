@@ -2,6 +2,7 @@
 
 using namespace std;
 
+// como não vou modificar a string, melhor -> const string& d <-
 int solve(string& d)
 {
     int maior = 1, atual = 1, n = d.size() - 1;
@@ -14,6 +15,7 @@ int solve(string& d)
         }
         else
         {   
+            // utilização da função max é interessante
             if (atual > maior)
             {
                 maior = atual;

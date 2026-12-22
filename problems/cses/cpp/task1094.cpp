@@ -5,6 +5,7 @@ using namespace std;
 
 using ll = long long;
 
+// cópia desnecessária para a função, melhor -> vector<int>& x <-
 ll solve(vector<int> x){
     ll sum = 0;
     int n = x.size(), aux;
